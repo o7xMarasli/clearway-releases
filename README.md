@@ -29,6 +29,7 @@ DNS zehirlemesini ve SNI engelini aşan, sade bir Windows uygulaması.
 - **Engelsiz sitelere dokunmaz:** Önce normal bağlanmayı dener, gerekirse devreye girer.
 - **Zehirli DNS'e kanmaz:** Adresleri şifreli DNS ile çözer. İsterseniz sağlayıcıyı kendiniz seçersiniz.
 - **Discord Mode:** Discord'un uygulaması, güncellemesi, sesi ve yayını tek ayarda.
+- **Roblox Mode:** Roblox'un masaüstü uygulaması (kendi kurulumu ve Microsoft Store sürümü) ve sitesi.
 - **Kendini günceller:** Yeni sürüm arka planda iner ve siz oyundayken kurulmaz.
 - **Temiz kapanır:** Uygulama çökse bile sistem ayarları eski haline döner. PC aniden kapanırsa bir sonraki oturumda düzeltilir.
 
@@ -38,26 +39,24 @@ DNS zehirlemesini ve SNI engelini aşan, sade bir Windows uygulaması.
 2. Windows "bilgisayarınızı korudu" derse **Ek bilgi → Yine de çalıştır**'a tıklayın. Kurulum dosyası kod imzalı olmadığı için bu uyarı çıkabilir.
 3. Clearway'i açın ve büyük düğmeye dokunun.
 
-Yönetici izni istemez. Yalnızca Discord Mode'u açarsanız izin ister.
+Yönetici izni istemez. Yalnızca Discord Mode ya da Roblox Mode'u açarsanız izin ister.
 
 ## Oyunlar ve anti-cheat
 
 Clearway varsayılan olarak **sürücü kurmaz** ve oyun süreçlerine dokunmaz. Microsoft, Xbox, Minecraft, Steam, Epic, Riot ve benzeri platformların alan adları hiçbir zaman Clearway'den geçmez.
 
-Sürücü yalnızca **Discord Mode** açıkken, Discord sesi için kullanılır (WinDivert) ve siz kapatana kadar açık kalır; oyun açılsa da kapanmaz. Bazı anti-cheat'ler (Vanguard, Easy Anti-Cheat, BattlEye gibi) bu tür bir sürücü yüklüyken oyunu açmayabilir ya da sunucudan düşürebilir. Böyle bir durumda oyundan önce Discord Mode'u kapatın.
+Sürücü (WinDivert) yalnızca **Discord Mode** ya da **Roblox Mode** açıkken kullanılır ve siz kapatana kadar açık kalır; oyun açılsa da kapanmaz. Roblox uygulaması sistem proxy'sini kullanmadığı için Roblox Mode sürücüyle yalnızca Roblox adreslerinin DNS cevabını düzeltir ve bağlantının ilk paketini böler; oyun sunucusu trafiğine dokunmaz. Bazı anti-cheat'ler (Vanguard, Easy Anti-Cheat, BattlEye gibi) bu tür bir sürücü yüklüyken oyunu açmayabilir ya da sunucudan düşürebilir. Böyle bir durumda oyundan önce bu modları kapatın.
 
 ## Sınırlar
 
 - **IP adresiyle engellenen siteler açılmaz.** Bunun için VPN gerekir.
-- **Discord Mode'da** antivirüs WinDivert dosyalarını işaretleyebilir. Bu dosyalar uygulamayla gelmez, Discord Mode'u açınca iner ve yüklenmeden önce doğrulanır.
-- **Her güncellemeden sonra** Discord Mode ses sürücüsü için yeniden yönetici izni ister.
+- **Discord Mode ve Roblox Mode'da** antivirüs WinDivert dosyalarını işaretleyebilir. Bu dosyalar uygulamayla gelmez, mod açılınca iner ve yüklenmeden önce doğrulanır.
+- **Her güncellemeden sonra** bu modlar sürücü için yeniden yönetici izni ister.
 - Windows 10'da denenmiştir. Şimdilik yalnızca Windows sürümü var.
 
 ## Gizlilik
 
-Clearway çevrimiçi kullanıcı sayısını göstermek için 15 dakikada bir, **her açılışta yeniden üretilen rastgele bir kimlik** gönderir. Sunucuda yalnızca bu kimlik ve son görülme zamanı tutulur, 20 dakika sonra silinir. Hangi siteleri açtığınız gönderilmez; IP adresiniz kaydedilmez. Bu sayım **Ayarlar → Anonim sayım** ile kapatılabilir.
-
-Uygulama ayrıca güncelleme için bu depoya, DNS çözümü için seçili sağlayıcıya bağlanır.
+Clearway hiçbir kullanım verisi ya da sayım göndermez (0.1.4'ten beri çevrimiçi sayacı da yok). Uygulama yalnızca güncelleme için bu depoya, DNS çözümü için seçili sağlayıcıya bağlanır.
 
 ## Sık sorulan sorular
 
@@ -93,6 +92,6 @@ Kaynak kod şu an açık değil. Bu depo yalnızca sürümleri ve kurulum dosyal
 
 ---
 
-<sub>Clearway bağımsız bir projedir; Discord, Microsoft, Valve, Riot veya sözü geçen diğer şirketlerle bağlantısı yoktur. Bulunduğunuz ülkenin yasalarına uymak sizin sorumluluğunuzdadır.</sub>
+<sub>Clearway bağımsız bir projedir; Discord, Roblox, Microsoft, Valve, Riot veya sözü geçen diğer şirketlerle bağlantısı yoktur. Bulunduğunuz ülkenin yasalarına uymak sizin sorumluluğunuzdadır.</sub>
 
 <sub>*Clearway bypasses DNS poisoning and SNI filtering on Windows with one click, without touching your games.*</sub>
